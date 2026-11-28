@@ -1,0 +1,5 @@
+employee_id,department,city,employment_type
+EMP-101,People Operations,Bengaluru,Full-time
+EMP-102,Engineering,Hyderabad,Full-time
+EMP-103,Finance,Chennai,Contract
+EMP-104,Operations,Pune,Full-time
