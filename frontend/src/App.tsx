@@ -175,4 +175,7 @@ function ChatPage(){
 
 function EmptyPage({title,eyebrow,icon:Icon,copy}:{title:string,eyebrow:string,icon:any,copy:string}){return <div className="page"><div className="page-heading"><div><p className="eyebrow">{eyebrow}</p><h1>{title}</h1></div></div><section className="panel large-empty"><div className="empty-orb"><Icon size={32}/></div><h2>No data in this workspace</h2><p>{copy}</p></section></div>}
 
-export default function App(){return <BrowserRouter><Shell/></BrowserRouter>}
+export default function App(){
+  const basename = import.meta.env.BASE_URL.replace(/\/$/, '')
+  return <BrowserRouter basename={basename}><Shell/></BrowserRouter>
+}
