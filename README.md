@@ -2,6 +2,8 @@
 
 FORGEAI is a full-stack AI engineering workspace that turns a brief and uploaded documents into a tested, optimized RAG agent.
 
+Hosted app link : https://anjali19566.github.io/FORGEAI/
+
 ## Stack
 - React + TypeScript + Vite + Tailwind CSS
 - Framer Motion, Lucide React, Recharts
